@@ -98,7 +98,7 @@ Wind
 
 ### Flowmap Nodes
 Flowmaps define prevailing winds for an entire body in one single file. If desired, multiple of them can be used to define prevailing winds at different altitudes. 
-A Flowmap is encoded as a texture with the Red (R) channel representing East/West, the Green (G) channel representing North/South, and the Blue (B) channel representing Up/Down. An important thing to note is that a flowmap reads a value on a range of [-1,1], while the color on a flowmap has a range of [0,1]. Thus, a color of `0.5`, or 127 on the color range [0,255] represents a neutral wind speed for that direction. 
+A Flowmap is encoded as a texture with the Red (R) channel representing East/West, the Green (G) channel representing North/South, and the Blue (B) channel representing Up/Down. An important thing to note is that a flowmap reads a value on a range of [-1,1], while the color on a flowmap has a range of [0,1]. Thus, a color of `0.5`, or 127 on the color range [0,255] represents a neutral (or zero) wind speed for that direction. 
 - On the Red (R) channel, a positive value represents a west-to-east wind flow, while negative represents east-to-west.
 - On the Green (G) channel, a positive value represents a south-to-north wind flow, while a negative value represents north-to-south.
 - On the Blue (B) channel, a positive value represents an upwards wind flow, while a negative value represents a downwards wind flow.
