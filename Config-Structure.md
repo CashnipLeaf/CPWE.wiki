@@ -119,7 +119,7 @@ NOTE: The windSpeed key defines the maximum wind speed for *each component.* The
 
 ### Bringing it all together
 
-The example shown below includes a Vortex and a Flowmap for Kerbin.
+The example shown below includes a Vortex placed on top of the KSC and a Flowmap for Kerbin that defines wind flows from sea level to 10km in altitude.
 ```
 CPWE
 {
@@ -129,12 +129,20 @@ CPWE
 
         Wind
         {
-
+            patternType = Vortex
+            windSpeed = 15
+            longitude = -74
+            latitude = 0
+            radius = 2
+            maxAlt = 9000
         }
 
         Flowmap
         {
-
+            windSpeed = 15
+            maxAlt = 10000
+            useThirdChannel = false
+            map = ExampleConfigs/kerbin_highaltitude_flowmap.png
         }
     }
 }
