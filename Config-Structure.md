@@ -2,15 +2,15 @@
 This page covers the basics for writing configs for CPWE. 
 For this example, we will write a config for Kerbin, but you can interchange this with any body. 
 
-Every CPWE config starts with a top level node called "CPWE"
+Every CPWE config starts with a top level node called `CPWE`
 ```
 CPWE
 {
 
 }
 ```
-From there, we add bodies with subnodes titled "CPWE_BODY". This node must contain a "body" key which references the *internal* name of the body. 
-Obviously, for Kerbin, this is simply "Kerbin". 
+From there, we add bodies using subnodes titled `CPWE_BODY`. This node must contain a `body` key which references the *internal* name of the body. 
+Obviously, for Kerbin, this is simply "Kerbin".  
 Note: Under a given `CPWE` node, you may add any number of `CPWE_BODY` nodes as long as they refer to different bodies.
 ```
 CPWE
