@@ -1,4 +1,4 @@
-# Basic Config Structure
+## Basic Config Structure
 This page covers the basics for writing configs for CPWE. 
 For this example, we will write a config for Kerbin, but you can interchange this with any body. 
 
