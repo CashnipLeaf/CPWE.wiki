@@ -51,6 +51,44 @@ There are five wind objects you can define using a Wind node: Jetstream, Polarst
 - Vortex defines wind in a circular pattern
 - Converging defines wind that converges to a point. 
 
+Important note: all wind objects are defined using a Wind node. based on what patternType is inputted, CPWE will read different values.
+All wind objects have a common set of keys to input, and some have keys that are specific to a given pattern type. Some keys will also result in different behavior for different wind objects. 
+Keys with identical behavior across all wind patterns are as follows:
+```
+Wind
+{
+    patternType = (Jetstream, Polarstream, Updraft, Vortex, or Converging)
+    windSpeed = (wind speed in m/s.)
+        - for Jetstream, a positive wind speed results in west-to-east wind flows.
+        - for Polarstream, a positive wind speed results in south-to-north wind flows.
+        - for Updraft, a positive wind speed results in an upwards wind flow.
+        - for Vortex, a positive wind speed results in a clockwise wind flow around the center, assuming the surface of the body is the clock face.
+        - for Converging, a positive wind speed results in wind flows pointing towards the center.
+    minAlt = (minimum altitude this flowmap will apply to, in meters. default is zero, or sea level)
+    maxAlt = (maximum altitude this flowmap will apply to, in meters. default is infinity)
+    radius = (the radius or half the width of the pattern in degrees of longitude)
+}
+```
+Jetstream and Polarstream have specific behavior with the following keys:
+```
+Wind
+{
+    longitude = (for Jetstream, this defines the longitude that the stream starts at. ignored by Polarstream)
+    latitude = (for Polarstream, this defines the latitude that the stream starts at. ignored by Jetstream)
+    length = (the length of the stream in degrees of longitude/latitude.)
+        - A positive length value means the pattern extends west-to-east for Jetstream, and south-to-north for Polarstream. 
+        - A negative length value reverses this direction.
+}
+```
+The following keys have the same behavior for Vortex, Updraft, and Converging wind patterns:
+```
+Wind
+{
+    longitude = (the longitude of the center of the wind pattern)
+    latitude = (the latitude of the center of the wind pattern)
+}
+```
+
 ### Flowmap Nodes
 Flowmaps define prevailing winds for an entire body in one single file. If desired, multiple of them can be used to define prevailing winds at different altitudes. 
 A Flowmap is encoded as a texture with the Red (R) channel representing East/West, the Green (G) channel representing North/South, and the Blue (B) channel representing Up/Down. An important thing to note is that a flowmap reads a value on a range of [-1,1], while the color on a flowmap has a range of [0,1]. Thus, a color of `0.5`, or 127 on the color range [0,255] represents a neutral wind speed for that direction. 
