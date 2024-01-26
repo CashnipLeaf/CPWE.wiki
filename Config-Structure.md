@@ -104,5 +104,6 @@ Flowmap
     maxAlt = (maximum altitude this flowmap will apply to, in meters. default is infinity)
     useThirdChannel = (true/false. if set to true, CPWE will read the flowmap's blue channel. default is false)
     map = (file path to your texture, starting inside the GameData folder. e.g. "CPWE_configs/my_flowmap.png")
+        - I recommend using a flowmap that has a 2:1 aspect ratio (i.e. 1024x512 pixels)
 }
 ```
