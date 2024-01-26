@@ -117,7 +117,7 @@ Flowmap
 ```
 NOTE: The windSpeed key defines the maximum wind speed for *each component.* Therefore, it is possible to have a local wind speed higher than the base speed depending on the values in the flowmap.
 
-### Bringing it all together
+## Bringing it all together
 
 The example shown below includes a Vortex placed on top of the KSC and a Flowmap for Kerbin that defines wind flows from sea level to 10km in altitude.
 ```
