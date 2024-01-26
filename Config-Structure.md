@@ -63,8 +63,8 @@ The Flowmap node goes as follows:
 Flowmap
 {
     windSpeed = (base wind speed in m/s)
-    minAlt = (minimum altitude this flowmap will apply to, in meters. If omitted, default is zero, or sea level)
-    maxAlt = (maximum altitude this flowmap will apply to, in meters. If omitted, default is infinity)
+    minAlt = (minimum altitude this flowmap will apply to, in meters. default is zero, or sea level)
+    maxAlt = (maximum altitude this flowmap will apply to, in meters. default is infinity)
     useThirdChannel = (true/false. if set to true, CPWE will read the flowmap's blue channel. default is false)
     map = (file path to your texture, starting inside the GameData folder. e.g. "CPWE_configs/my_flowmap.png")
 }
