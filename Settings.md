@@ -1,4 +1,6 @@
 CPWE has a settings config file (CPWE_Settings.cfg) with three settings in it:  
+
+
 GlobalWindSpeedMultiplier = 1.0
 - This adds a multiplier to the wind speed affecting your craft. I do not recommend setting this higher than its default value of 1.0 
 
