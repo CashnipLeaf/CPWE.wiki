@@ -10,13 +10,19 @@ CPWE
 }
 ```
 From there, we add bodies with subnodes titled "CPWE_BODY". This node must contain a "body" key which references the *internal* name of the body. 
-Obviously, for Kerbin, this is simply "Kerbin".
+Obviously, for Kerbin, this is simply "Kerbin". 
+Note: Under a given `CPWE` node, you may add any number of `CPWE_BODY` nodes as long as they refer to different bodies.
 ```
 CPWE
 {
     CPWE_BODY
     {
         body = Kerbin
+    }
+    //Duna included for the sake of example, will be omitted in future examples
+    CPWE_BODY
+    {
+        body = Duna
     }
 }
 ```
@@ -105,5 +111,28 @@ Flowmap
     useThirdChannel = (true/false. if set to true, CPWE will read the flowmap's blue channel. default is false)
     map = (file path to your texture, starting inside the GameData folder. e.g. "CPWE_configs/my_flowmap.png")
         - I recommend using a flowmap that has a 2:1 aspect ratio (i.e. 1024x512 pixels)
+}
+```
+
+### Bringing it all together
+
+The example shown below includes
+```
+CPWE
+{
+    CPWE_BODY
+    {
+        body = Kerbin
+
+        Wind
+        {
+
+        }
+
+        Flowmap
+        {
+
+        }
+    }
 }
 ```
