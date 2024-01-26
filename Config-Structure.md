@@ -1,6 +1,5 @@
 # Basic Config Structure
-(IMPORTANT: This page is incomplete. I will finish it before the beta release.)
- 
+(IMPORTANT: This page is incomplete. I will finish it before the beta release.)  
 This page covers the basics for writing configs for CPWE. 
 For this example, we will write a config for Kerbin, but you can interchange this with any body. 
 
