@@ -67,7 +67,8 @@ Wind
         - for Jetstream, a positive wind speed results in west-to-east wind flows.
         - for Polarstream, a positive wind speed results in south-to-north wind flows.
         - for Updraft, a positive wind speed results in an upwards wind flow.
-        - for Vortex, a positive wind speed results in a clockwise wind flow around the center, assuming the surface of the body is the clock face.
+        - for Vortex, a positive wind speed results in a clockwise wind flow around the center, 
+              assuming the surface of the body is the clock face.
         - for Converging, a positive wind speed results in wind flows pointing towards the center.
     minAlt = (minimum altitude this flowmap will apply to, in meters. default is zero, or sea level)
     maxAlt = (maximum altitude this flowmap will apply to, in meters. default is infinity)
@@ -81,7 +82,8 @@ Wind
     longitude = (for Jetstream, this defines the longitude that the stream starts at. ignored by Polarstream)
     latitude = (for Polarstream, this defines the latitude that the stream starts at. ignored by Jetstream)
     length = (the length of the stream in degrees of longitude/latitude.)
-        - A positive length value means the pattern extends west-to-east for Jetstream, and south-to-north for Polarstream. 
+        - A positive length value means the pattern extends west-to-east for Jetstream, 
+            and south-to-north for Polarstream. 
         - A negative length value reverses this direction.
 }
 ```
