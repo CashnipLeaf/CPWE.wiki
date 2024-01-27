@@ -1,10 +1,12 @@
 # Advanced Config Options
 
-For more advanced wind behavior, you can use floatcurves to define some aspects of the wind in place of some of the regular keys.
+For more advanced wind behavior, you can use floatcurves to define some aspects of the wind in place of some of the regular keys.  
+NOTE: CPWE will **always prefer floatcurves** over keys. If you have both the key(s) and the floatcurve intended to replace it/them in a given Wind or Flowmap node, CPWE will ignore the keys and use the floatcurve instead.
 
 ### Wind Nodes
 
-Wind nodes can use the following float curves:
+(IMPORTANT: Some floatcurves can only be used by certain wind pattern types. All the wind patterns that a given floatcurve can be applied to are listed under each floatcurve)
+Wind nodes can use the following floatcurves:
 ```
 Wind
 {
