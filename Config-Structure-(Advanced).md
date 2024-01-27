@@ -5,7 +5,7 @@ NOTE: CPWE will **always prefer floatcurves** over keys. If you have both the ke
 
 ### Wind Nodes
 
-(IMPORTANT: Some floatcurves can only be used by certain wind pattern types. All the wind patterns that a given floatcurve can be applied to are listed under each floatcurve)
+(IMPORTANT: Some floatcurves can only be used by certain wind pattern types. All the wind patterns that a given floatcurve can be applied to are listed under each floatcurve)  
 Wind nodes can use the following floatcurves:
 ```
 Wind
