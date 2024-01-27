@@ -19,12 +19,12 @@ Wind
     }
     LatitudeCurve
     {
-        //Used by the Jetstream pattern to define its Latitude as a function of Longitude.
+        //Used exclusively by the Jetstream pattern to define its Latitude as a function of Longitude.
         //used in place of the "latitude" key
     }
     LongitudeCurve
     {
-        //Used by the Polarstream pattern to define its Longitude as a function of Latitude.
+        //Used exclusively by the Polarstream pattern to define its Longitude as a function of Latitude.
         //used in place of the "longitude" key
     }
 }
