@@ -10,7 +10,8 @@ Wind
 {
     AltitudeSpeedMultiplierCurve
     {
-        //Add a multiplier to the wind speed based on altitude. Intended use is to scale it from 0 to 1, but there is no theoretical limit.
+        //Add a multiplier to the wind speed based on altitude. 
+        //Intended use is to scale it from 0 to 1, but there is no theoretical limit.
         //used in place of the "minAlt" and "maxAlt" keys
         //All wind pattern types can use this
     }
@@ -35,8 +36,9 @@ Flowmap
 {
     AltitudeSpeedMultiplierCurve
     {
-         //Add a multiplier to the wind speed based on altitude. Intended use is to scale it from 0 to 1, but there is no theoretical limit.
-         //used in place of the "minAlt" and "maxAlt" keys
+        //Add a multiplier to the wind speed based on altitude. 
+        //Intended use is to scale it from 0 to 1, but there is no theoretical limit.
+        //used in place of the "minAlt" and "maxAlt" keys
     }
 }
 ```
