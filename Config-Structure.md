@@ -120,17 +120,6 @@ Flowmap
 ```
 NOTE: The windSpeed key defines the maximum wind speed for *each component.* Therefore, it is possible to have a local wind speed higher than the base speed depending on the values in the flowmap.
 
-For more advanced wind behavior, you can use floatcurves to define some aspects of the wind:
-```
-Flowmap
-{
-    AltitudeSpeedMultiplierCurve
-    {
-         //Add a multiplier to the wind speed based on altitude. Intended use is to scale it from 0 to 1, but there is no theoretical limit.
-    }
-}
-```
-
 ## Bringing it all together
 
 The example shown below includes a Vortex placed on top of the KSC and a Flowmap for Kerbin that defines wind flows from sea level to 10km in altitude.
