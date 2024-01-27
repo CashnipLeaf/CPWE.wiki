@@ -2,7 +2,7 @@
 This page covers the basics for writing configs for CPWE. 
 For this example, we will write a config for Kerbin, but you can interchange this with any body. 
 
-An important note: Wind forces in CPWE are additive. That is to say, if you have an updraft of 20m/s overlapping with an updraft of 10m/s, the overlapping region will experience a combined 30m/s updraft.
+An important note: Wind vectors in CPWE are additive. That is to say, if you have an updraft of 20m/s overlapping with an updraft of 10m/s, the overlapping region will experience a combined 30m/s updraft.
 
 Every CPWE config starts with a top level node called `CPWE`
 ```
