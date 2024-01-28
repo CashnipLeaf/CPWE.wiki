@@ -105,6 +105,8 @@ A Flowmap is encoded as a texture with the Red (R) channel representing East/Wes
 - On the Green (G) channel, a positive value represents a south-to-north wind flow, while a negative value represents north-to-south.
 - On the Blue (B) channel, a positive value represents an upwards wind flow, while a negative value represents a downwards wind flow.
 
+NOTE: The flowmap should be flipped horizontally relative to a surface .png map.
+
 The Flowmap node goes as follows:
 ```
 Flowmap
