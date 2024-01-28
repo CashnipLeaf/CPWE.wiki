@@ -1,7 +1,8 @@
 # Advanced Config Options
 
-For more advanced wind behavior, you can use floatcurves to define some aspects of the wind in place of some of the regular keys.  
-NOTE: CPWE will **always prefer floatcurves** over keys. If you have both the key(s) and the floatcurve intended to replace it/them in a given Wind or Flowmap node, CPWE will ignore the keys and use the floatcurve instead.
+This section covers more advanced settings that can be used to define more complex wind behavior. 
+
+NOTE: CPWE will **always prefer the more advanced settings.** For instance: if you have both the key(s) and the floatcurve intended to replace it/them in a given Wind or Flowmap node, CPWE will ignore the keys and use the floatcurve instead.
 
 ### Wind Nodes
 
@@ -32,13 +33,18 @@ Wind
 
 ### Flowmap Nodes
 
-Flowmap nodes can use the following floatcurves:
+Flowmap nodes have the following set of more advanced settings:
 ```
 Flowmap
 {
+    //All three axes of the flowmap can have separate base speeds using any or all of the following keys:
+    eastWestWindSpeed = (wind speed in the east/west direction, or red channel)
+    northSouthWindSpeed = (wind speed in the north/south direction, or green channel)
+    verticalWindSpeed = (wind speed in the up/down direction, or blue channel)
+
     AltitudeSpeedMultiplierCurve
     {
-        //Add a multiplier to the wind speed based on altitude. 
+        //A floatcurve to a multiplier to the wind speed based on altitude. 
         //Intended use is to scale it from 0 to 1, but there is no theoretical limit.
         //used in place of the "minAlt" and "maxAlt" keys
     }
