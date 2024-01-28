@@ -48,7 +48,7 @@ CPWE
     }
 }
 ```
-Note: you may add as many or as few of these as you would like. 
+You can then add as many or as few Wind and/or Flowmap nodes as you like.
 
 ### Wind Nodes
 There are five wind objects you can define using a Wind node: Jetstream, Polarstream, Updraft, Vortex, and Converging:
