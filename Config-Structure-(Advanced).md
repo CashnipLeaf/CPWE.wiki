@@ -33,11 +33,11 @@ Wind
 
 ### Flowmap Nodes
 
-Flowmap nodes have the following set of more advanced settings:
+Flowmap nodes have the following set of advanced settings:
 ```
 Flowmap
 {
-    //All three axes of the flowmap can have separate base speeds using any or all of the following keys:
+    //The different axes of a flowmap can have separate base speeds using any or all of the following keys:
     eastWestWindSpeed = (wind speed in the east/west direction, or red channel)
     northSouthWindSpeed = (wind speed in the north/south direction, or green channel)
     verticalWindSpeed = (wind speed in the up/down direction, or blue channel)
