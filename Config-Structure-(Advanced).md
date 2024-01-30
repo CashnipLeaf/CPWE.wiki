@@ -20,42 +20,44 @@ Wind
     AltitudeSpeedMultiplierCurve
     {
         //Used by all wind patterns to add a multiplier to the wind speed based on altitude. 
-        //used in place of the "minAlt" and "maxAlt" keys
+        //Used in place of the "minAlt" and "maxAlt" keys.
         //Both Domain and Range are not clamped. 
     }
     RadiusCurve
     {
         //Used by JetStream and PolarStream to set the radius (1/2 the width) of the 
         //    current as a function of longitude and latitude, respectively.
-        //Used in place of the "radius" key
-        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream
+        //Used in place of the "radius" key.
+        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream.
         //Range has a minimum of 0.
     }
     LatitudeCurve
     {
         //Used exclusively by the Jetstream pattern to define its Latitude as a function of Longitude.
-        //Used in place of the "latitude" key
-        //Domain is clamped to [-180, 180]
-        //Range is clamped to [-90, 90]
+        //Used in place of the "latitude" key.
+        //Domain is clamped to [-180, 180].
+        //Range is clamped to [-90, 90].
     }
     LongitudeCurve
     {
         //Used exclusively by the Polarstream pattern to define its Longitude as a function of Latitude.
-        //Used in place of the "longitude" key
-        //Domain is clamped to [-90, 90]
-        //Range is clamped to [-180, 180]
+        //Used in place of the "longitude" key.
+        //Domain is clamped to [-90, 90].
+        //Range is clamped to [-180, 180].
     }
     LonLatSpeedMultiplierCurve
     {
         //Used by JetStream and PolarStream to add a multiplier to the wind speed based on 
         //    longitude or latitude, respectively.
-        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream; Range is not clamped and can go negative if desired.
+        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream.
+        //Range is not clamped and can go negative if desired.
     }
     RadiusSpeedMultiplierCurve
     {
         //Used by all wind patterns to add a wind speed multiplier based on the 
         //    fraction of the distance to the center of the current
-        //Domain is clamped to [0,1]; Range is not clamped and can go negative if desired.
+        //Domain is clamped to [0,1].
+        //Range is not clamped and can go negative if desired.
     }
 }
 ```
@@ -76,7 +78,8 @@ Flowmap
     {
         //Adds a multiplier to the wind speed based on altitude. 
         //used in place of the "minAlt" and "maxAlt" keys
-        //Domain is not clamped; Range has a minimum of 0.
+        //Domain is not clamped.
+        //Range has a minimum of 0.
     }
     EastWestAltitudeSpeedMultiplierCurve
     { 
