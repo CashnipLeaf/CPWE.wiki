@@ -44,7 +44,8 @@ Wind
     }
     LonLatSpeedMultiplierCurve
     {
-        //Used by JetStream and PolarStream to add a multiplier to the wind speed based on longitude or latitude, respectively.
+        //Used by JetStream and PolarStream to add a multiplier to the wind speed based on 
+        //    longitude or latitude, respectively.
         //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream
         //Range is not clamped and can go negative if desired.
     }
