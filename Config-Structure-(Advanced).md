@@ -21,36 +21,35 @@ Wind
     {
         //Used by all wind patterns to add a multiplier to the wind speed based on altitude. 
         //used in place of the "minAlt" and "maxAlt" keys
-        //Both Domain and Range are unclamped. 
+        //Both Domain and Range are not clamped. 
     }
     RadiusCurve
     {
         //Used by JetStream and PolarStream to set the radius (1/2 the width) of the current as a function of longitude and latitude, respectively.
         //used in place of the "radius" key
-        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream, Range is unclamped.
+        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream; Range has a minimum of 0.
     }
     LatitudeCurve
     {
         //Used exclusively by the Jetstream pattern to define its Latitude as a function of Longitude.
         //used in place of the "latitude" key
-        //Clamped to a domain of [-180, 180] and a range of [-90, 90]
+        //Domain is clamped to [-180, 180]; Range is clamped to [-90, 90]
     }
     LongitudeCurve
     {
         //Used exclusively by the Polarstream pattern to define its Longitude as a function of Latitude.
         //used in place of the "longitude" key
-        //Clamped to a domain of [-90, 90] and a range of [-180, 180]
+        //Domain is clamped to [-90, 90]; Range is clamped to [-180, 180]
     }
     LonLatSpeedMultiplierCurve
     {
         //Used by JetStream and PolarStream to add a multiplier to the wind speed based on longitude or latitude, respectively.
-        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream, Range is unclamped.
+        //Domain is clamped to [-180, 180] for Jetstream and [-90, 90] for PolarStream; Range is not clamped and can go negative if desired.
     }
     RadiusSpeedMultiplierCurve
     {
         //Used by all wind patterns to add a wind speed multiplier based on the fraction of the distance to the center of the current
-        //Clamped to a domain of [0,1]
-        //Range is NOT clamped and can go negative if desired.
+        //Domain is clamped to [0,1]; Range is not clamped and can go negative if desired.
     }
 }
 ```
@@ -69,23 +68,23 @@ Flowmap
     //The following FloatCurves can be applied to a flowmap:
     AltitudeSpeedMultiplierCurve
     {
-        //A FloatCurve to a multiplier to the wind speed based on altitude. 
+        //Adds a multiplier to the wind speed based on altitude. 
         //used in place of the "minAlt" and "maxAlt" keys
-        //Domain is not clamped, Range has a minimum of 0.
+        //Domain is not clamped; Range has a minimum of 0.
     }
     EastWestAltitudeSpeedMultiplierCurve
     { 
-        //A FloatCurve to add a separate multiplier to the east/west (red) component based on altitude.
+        //Adds an additional multiplier to the east/west (red) component based on altitude.
         //Range is not clamped and can go negative if desired.
     }
     NorthSouthAltitudeSpeedMultiplierCurve
     { 
-        //A FloatCurve to add a separate multiplier to the north/south (green) component based on altitude.
+        //Adds an additional multiplier to the north/south (green) component based on altitude.
         //Range is not clamped and can go negative if desired.
     }
     VerticalAltitudeSpeedMultiplierCurve
     { 
-        //A FloatCurve to add a separate multiplier to the vertical (blue) component based on altitude.
+        //Adds an additional multiplier to the vertical (blue) component based on altitude.
         //Range is not clamped and can go negative if desired.
     }
 }
