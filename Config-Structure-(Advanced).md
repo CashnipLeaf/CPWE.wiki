@@ -102,37 +102,27 @@ Wind
 
 ## Advanced Flowmap Node Settings
 
-Flowmap nodes have the following set of advanced settings:
+Flowmaps can have their base speeds set independently on all three axes. In addition, each of the three axes can also have an additional wind speed multiplier vs altitude curve inputted to change the base wind speed with altitude. This multiplier gets added on top of the fade behavior settings mentioned above. Also, these multiplier curves are not clamped and can go negative if desired. 
 ```
 Flowmap
 {
-    //The different axes of a flowmap can have separate base speeds using any or all of the following keys:
+    //The following keys set the wind speed for each axis. 
+    //In the event that such a key is not entered, the value from the `windSpeed` key will be used instead.
     eastWestWindSpeed = (wind speed in m/s in the east/west direction, or red channel)
     northSouthWindSpeed = (wind speed in m/s in the north/south direction, or green channel)
     verticalWindSpeed = (wind speed in m/s in the up/down direction, or blue channel)
 
-    //The following FloatCurves can be applied to a flowmap:
-    AltitudeSpeedMultiplierCurve
-    {
-        //Adds a multiplier to the wind speed based on altitude. 
-        //used in place of the "minAlt" and "maxAlt" keys
-        //Domain is not clamped.
-        //Range has a minimum of 0.
-    }
     EastWestAltitudeSpeedMultiplierCurve
     { 
         //Adds an additional multiplier to the east/west (red) wind component based on altitude.
-        //Range is not clamped and can go negative if desired.
     }
     NorthSouthAltitudeSpeedMultiplierCurve
     { 
         //Adds an additional multiplier to the north/south (green) wind component based on altitude.
-        //Range is not clamped and can go negative if desired.
     }
     VerticalAltitudeSpeedMultiplierCurve
     { 
         //Adds an additional multiplier to the vertical (blue) wind component based on altitude.
-        //Range is not clamped and can go negative if desired.
     }
 }
 ```
