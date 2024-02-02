@@ -106,7 +106,7 @@ A Flowmap is encoded as a texture with the Red (R) channel representing East/Wes
 - On the Green (G) channel, a positive value represents a south-to-north wind flow, while a negative value represents north-to-south.
 - On the Blue (B) channel, a positive value represents an upwards wind flow, while a negative value represents a downwards wind flow.
 
-NOTE: The flowmap should **not** be flipped on either the horizontal or vertical axis.
+**IMPORTANT:** The flowmap should **not** be flipped on the horizontal or vertical axis.
 
 The Flowmap node goes as follows:
 ```
@@ -116,8 +116,8 @@ Flowmap
     minAlt = (minimum altitude this flowmap will apply to, in meters. default is zero, or sea level)
     maxAlt = (maximum altitude this flowmap will apply to, in meters. default is infinity)
     useThirdChannel = (true/false. if set to true, CPWE will read the flowmap's blue channel. default is false)
-    map = (file path to your texture, starting inside the GameData folder. e.g. "CPWE_configs/my_flowmap.png")
-        - I recommend using a flowmap that has a 2:1 aspect ratio (i.e. 1024x512 pixels)
+    map = (file path to your texture, starting inside the GameData folder. e.g. "CPWE_configs/PluginData/Kerbin_flowmap.png")
+        //I recommend using a flowmap that has a 2:1 aspect ratio (i.e. 1024x512 pixels)
 }
 ```
 NOTE: The windSpeed key defines the maximum wind speed for *each component.* Therefore, it is possible to have a local wind speed higher than the base speed depending on the values in the flowmap.
