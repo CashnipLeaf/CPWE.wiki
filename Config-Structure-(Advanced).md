@@ -43,6 +43,8 @@ Wind
     }
 }
 ```
+If you want the wind speed to be fully faded out, the multiplier should return zero. It is up to you to ensure that your floatcurve does this properly.
+
 **NOTE:** If you have both an `AltitudeRange {}` node and an `AltitudeSpeedMultiplierCurve {}` in a given Wind or Flowmap node, **only the multiplier curve will be read.**
 
 ## Advanced Wind Node Settings
