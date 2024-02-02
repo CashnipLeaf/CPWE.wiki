@@ -9,7 +9,7 @@ Some Terminology to clarify before going in:
 
 ## Altitude-based Fade Behavior  
 When using the minAlt and maxAlt keys, default fade behavior is set up so that the wind pattern or flowmap will fade in/out at the upper and lower 10% of the pattern or the upper and lower 1000m (1km), whichever is lower. However, that may not be ideal for some applications, and greater control over fade behavior may be desired.  
-**NOTE:** Even though only the wind node is shown in the examples, these settings can also be applied to Flowmaps.
+**NOTE:** Even though only the wind node is shown in the examples below, these settings can also be applied to Flowmaps.
 
 ### AltitudeRange
 Both Wind objects and Flowmaps can take in an `AltitudeRange {}` node which provides start and end points for fade behavior. 
