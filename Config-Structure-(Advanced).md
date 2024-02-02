@@ -10,7 +10,45 @@ Some Terminology to clarify before going in:
 - Range = the set of Y values that can be outputted
 - Clamp = restrict a value to a certain minimum and maximum value.
 
-### Wind Nodes
+## Fade Behavior  
+When using the minAlt and maxAlt keys, default fade behavior is set up so that the wind pattern or flowmap will fade in/out at the upper and lower 10% of the pattern or the upper and lower 1000m (1km), whichever is lower. However, that may not be ideal for some applications, and greater control over fade behavior may be desired.  
+**NOTE:** Even though only the wind node is shown in the examples, these settings can also be applied to Flowmaps.
+
+### AltitudeRange
+Both Wind objects and Flowmaps can take in an `AltitudeRange {}` node which provides start and end points for fade behavior. 
+
+```
+Wind
+{
+    AltitudeRange
+    {
+        startStart = (The lowest altitude where the wind object or flowmap will take effect)
+        startEnd = (The lowest altitude where the wind object or flowmap is at 100% of its base speed)
+        endStart = (The highest altitude where the wind object or flowmap is at 100% of its base speed)
+        endEnd = (The highest altitude where the wind object or flowmap will take effect)
+    }
+}
+```
+Between startStart and startEnd, and endStart and endEnd, the wind object or flowmap's speed will be linearly interpolated between 0% and 100% of the base speed. This setting will be most useful if you plan to stack flowmaps on top of each other for different wind patterns at different altitude ranges.  
+Note: If any keys are missing from an `AltitudeRange {}` node, default values and fade behavior from the minAlt and maxAlt keys will be used instead.
+
+### AltitudeSpeedMultiplierCurve  
+If even more control over wind fades is desired, or if you want the wind speed to go over 100% of the base speed, then you may elect to use an `AltitudeSpeedMultiplierCurve {}` floatcurve, which fits in as shown here:
+```
+Wind
+{
+    AltitudeSpeedMultiplierCurve
+    {
+        //Adds a multiplier to the wind speed based on altitude. 
+        //For Wind objects, this multiplier can go negative.
+        //For Flowmaps, this multiplier cannot go below zero
+        //    (i.e. if a multiplier less than zero is outputted, it is instead set to zero).
+    }
+}
+```
+**NOTE:** If you have both an `AltitudeRange {}` node and an `AltitudeSpeedMultiplierCurve {}` in a given Wind or Flowmap node, **only the multiplier curve will be read.**
+
+## Advanced Wind Node Settings
 
 (IMPORTANT: Some floatcurves can only be used by certain wind pattern types. All the wind patterns that a given floatcurve can be applied to are listed under each floatcurve)  
 Wind nodes can use the following floatcurves:
@@ -62,7 +100,7 @@ Wind
 }
 ```
 
-### Flowmap Nodes
+## Advanced Flowmap Node Settings
 
 Flowmap nodes have the following set of advanced settings:
 ```
