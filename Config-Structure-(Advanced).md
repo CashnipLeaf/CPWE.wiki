@@ -1,6 +1,4 @@
-# Advanced Config Options
-
-This section covers more advanced settings that can be used to define more complex wind behavior. 
+This page covers more advanced settings that can be used to define more complex wind behavior. 
 
 CPWE will **always prefer the more advanced settings.** For instance: if you have both the key(s) and the floatcurve intended to replace it/them in a given Wind or Flowmap node, CPWE will ignore the keys and use the floatcurve instead.  
 
