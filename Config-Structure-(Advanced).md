@@ -49,7 +49,7 @@ If you want the wind speed to be fully faded out, the multiplier should return z
 
 ## Advanced Wind Node Settings
 
-**IMPORTANT:** Some of these settings can only be used by certain wind pattern types. All the wind patterns that a given setting can be applied to are listed under each setting.  
+**IMPORTANT:** Most of these settings can only be used by certain wind pattern types. All the wind patterns that a given setting can be applied to are listed under each setting.  
 Wind nodes can take in the following advanced settings:
 ```
 Wind
