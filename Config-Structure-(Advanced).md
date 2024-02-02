@@ -102,7 +102,7 @@ Wind
 
 ## Advanced Flowmap Node Settings
 
-Flowmaps can have their base speeds set independently on all three axes. In addition, each of the three axes can also have an additional wind speed multiplier vs altitude curve inputted to change the base wind speed with altitude. This multiplier gets added on top of the fade behavior settings mentioned above. Also, these multiplier curves are not clamped and can go negative if desired. 
+Flowmaps can have their base speeds set independently on all three axes. In addition, each of the three axes can also take in an additional wind speed multiplier vs altitude curve, which gets added on top of the fade behavior settings mentioned above. Also, these multiplier curves are not clamped and can go negative if desired. 
 ```
 Flowmap
 {
