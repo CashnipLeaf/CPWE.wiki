@@ -49,8 +49,8 @@ Wind
 
 ## Advanced Wind Node Settings
 
-(IMPORTANT: Some floatcurves can only be used by certain wind pattern types. All the wind patterns that a given floatcurve can be applied to are listed under each floatcurve)  
-Wind nodes can use the following floatcurves:
+**IMPORTANT:** Some of these settings can only be used by certain wind pattern types. All the wind patterns that a given setting can be applied to are listed under each setting.  
+Wind nodes can take in the following advanced settings:
 ```
 Wind
 {
@@ -98,12 +98,12 @@ Wind
 
 ## Advanced Flowmap Node Settings
 
-Flowmaps can have their base speeds set independently on all three axes. In addition, each of the three axes can also take in an additional wind speed multiplier vs altitude curve, which gets added on top of the fade behavior settings mentioned above. Also, these multiplier curves are not clamped and can go negative if desired. 
+Flowmaps can have different base speeds set on all three axes. In addition, each of the three axes can also take in an additional wind speed multiplier vs altitude curve, which gets added on top of the fade behavior settings mentioned above. Also, these multiplier curves are not clamped and can go negative if desired. 
 ```
 Flowmap
 {
     //The following keys set the wind speed for each axis. 
-    //In the event that such a key is not entered, the value from the `windSpeed` key will be used instead.
+    //In the event that one or more of these keys are not entered, the value from the `windSpeed` key will be used instead.
     eastWestWindSpeed = (wind speed in m/s in the east/west direction, or red channel)
     northSouthWindSpeed = (wind speed in m/s in the north/south direction, or green channel)
     verticalWindSpeed = (wind speed in m/s in the up/down direction, or blue channel)
