@@ -3,7 +3,7 @@
 This section covers more advanced settings that can be used to define more complex wind behavior. 
 
 CPWE will **always prefer the more advanced settings.** For instance: if you have both the key(s) and the floatcurve intended to replace it/them in a given Wind or Flowmap node, CPWE will ignore the keys and use the floatcurve instead.  
-NOTE: For all multiplier curves, if no curve is inputted, a default value of 1 is used.  The exception to these are the AltitudeSpeedMultiplierCurve and RadiusSpeedMultiplierCurve, which implement fade-out behavior towards the edge of the specified min/max altitudes and radius, respectively.  
+**NOTE:** For all multiplier curves, if no curve is inputted, a default value of 1 is used.  The exceptions to this rule are the `AltitudeSpeedMultiplierCurve {}` and `RadiusSpeedMultiplierCurve {}`, which implement fade-out behavior towards the edges of the specified min/max altitudes and radius, respectively.  
 
 Some Terminology to clarify before going in:
 - Domain = the set of X values that can be inputted
