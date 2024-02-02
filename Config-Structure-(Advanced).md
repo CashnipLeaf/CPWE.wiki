@@ -103,7 +103,8 @@ Flowmaps can have different base speeds set on all three axes. In addition, each
 Flowmap
 {
     //The following keys set the wind speed for each axis. 
-    //In the event that one or more of these keys are not entered, the value from the `windSpeed` key will be used instead.
+    //In the event that one or more of these keys are not entered, 
+    //    the value from the `windSpeed` key will be used instead.
     eastWestWindSpeed = (wind speed in m/s in the east/west direction, or red channel)
     northSouthWindSpeed = (wind speed in m/s in the north/south direction, or green channel)
     verticalWindSpeed = (wind speed in m/s in the up/down direction, or blue channel)
