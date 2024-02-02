@@ -13,6 +13,7 @@ CPWE
 ```
 From there, we add bodies using subnodes titled `CPWE_BODY`. This node must contain a `body` key which references the *internal* name of the body. 
 Obviously, for Kerbin, this is simply "Kerbin".  
+
 Note: Under a given `CPWE` node, you may add any number of `CPWE_BODY` nodes. If two nodes refer to the same body, the Wind and Flowmap nodes inside them will be merged together.
 ```
 CPWE
