@@ -20,8 +20,8 @@ Wind
     AltitudeRange
     {
         startStart = (The lowest altitude where the wind object or flowmap will take effect)
-        startEnd = (The lowest altitude where the wind object or flowmap is at 100% of its base speed)
-        endStart = (The highest altitude where the wind object or flowmap is at 100% of its base speed)
+        startEnd = (The lowest altitude where the wind object or flowmap will be at 100% of its base speed)
+        endStart = (The highest altitude where the wind object or flowmap will be at 100% of its base speed)
         endEnd = (The highest altitude where the wind object or flowmap will take effect)
     }
 }
