@@ -105,10 +105,13 @@ Flowmap
     //The following keys set the wind speed for each axis. 
     //In the event that one or more of these keys are not entered, 
     //    the value from the default windSpeed key will be used instead.
+
     eastWestWindSpeed = (wind speed in m/s in the east/west direction, or red channel)
     northSouthWindSpeed = (wind speed in m/s in the north/south direction, or green channel)
     verticalWindSpeed = (wind speed in m/s in the up/down direction, or blue channel)
 
+    //Additional Wind Speed Multiplier vs Altitude curves for each axis
+    //If the given curve is not inputted, it is assumed to return 1 at all altitudes.
     EastWestAltitudeSpeedMultiplierCurve
     { 
         //Adds an additional multiplier to the east/west (red) wind component based on altitude.
