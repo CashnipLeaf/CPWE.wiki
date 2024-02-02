@@ -87,10 +87,11 @@ Wind
     RadiusSpeedMultiplierCurve
     {
         //Used by all wind patterns to add a wind speed multiplier based on the 
-        //    fraction of the distance to the center of the current
+        //    fraction of the distance to the center of the current.
         //Domain is clamped to [0,1].
         //Range is not clamped and can go negative if desired.
-        //If this curve is not inputted, a default curve will be created that fades out at the outer 20% of the curve.
+        //If this curve is not inputted, 
+        //    a default curve will be created that fades out at the outer 20% of the curve.
     }
 }
 ```
