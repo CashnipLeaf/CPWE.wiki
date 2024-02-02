@@ -55,12 +55,6 @@ Wind nodes can use the following floatcurves:
 ```
 Wind
 {
-    AltitudeSpeedMultiplierCurve
-    {
-        //Used by all wind patterns to add a multiplier to the wind speed based on altitude. 
-        //Used in place of the "minAlt" and "maxAlt" keys.
-        //Both Domain and Range are not clamped. 
-    }
     RadiusCurve
     {
         //Used by JetStream and PolarStream to set the radius (1/2 the width) of the 
