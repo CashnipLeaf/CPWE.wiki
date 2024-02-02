@@ -30,7 +30,7 @@ Between startStart and startEnd, and endStart and endEnd, the wind object or flo
 Note: If any keys are missing from an `AltitudeRange {}` node, the default values and fade behavior from the minAlt and maxAlt keys will be used instead.
 
 ### AltitudeSpeedMultiplierCurve  
-If even more control over altitude fading is desired, or if you want the wind speed to go over 100% of the base speed at any point, then you may elect to use an `AltitudeSpeedMultiplierCurve {}` floatcurve instead, which fits in as shown here:
+If even greater control over altitude fading is desired, or if you want the wind speed to go over 100% of the base speed at any point, then you may elect to use an `AltitudeSpeedMultiplierCurve {}` floatcurve instead of the `AltitudeRange {}` node, which fits in as shown here:
 ```
 Wind
 {
