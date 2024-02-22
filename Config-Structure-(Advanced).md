@@ -126,3 +126,39 @@ Flowmap
     }
 }
 ```
+
+## Dynamic Wind Node Settings  
+These next few options allow you to make the winds more dynamic by having them change over time.  
+**IMPORTANT NOTES:** 
+- All time-based floatcurves will loop over once the end is reached. The end is determined by the highest time value you input.
+- Time is measured in seconds since the start of the save (Year 1, Day 1, 0h, 0m, 0s).
+```
+Wind
+{
+    TimeSpeedMultiplierCurve
+    {
+        //Adds a multiplier to the wind speed based on the time. 
+        //All wind objects can use this curve
+    }
+    LongitudeTimeCurve
+    {
+        //Sets the longitude of the center of the pattern based on time. 
+        //Only Vortex, Updraft, and Converging patterns can utilize this curve.
+    }
+    LatitudeTimeCurve
+    {
+        //Sets the latitude of the center of the pattern based on time. 
+        //Only Vortex, Updraft, and Converging patterns can utilize this curve.
+    }
+}
+```
+```
+Flowmap
+{
+    TimeSpeedMultiplierCurve
+    {
+        //Adds a multiplier to the wind speed based on the time.
+        //This multiplier is applied to all three components of the wind speed
+    }
+}
+```
