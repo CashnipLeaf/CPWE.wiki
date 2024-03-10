@@ -135,10 +135,20 @@ These next few options allow you to make the winds more dynamic by having them c
 ```
 Wind
 {
+    TimeSettings //controls fade-in and fade-out
+    {
+        interval = //the total duration of the time interval
+        duration = //the duration that the wind lasts within the time interval, starting at the beginning of the interval
+        fadeIn = //the time it takes for the wind begins to fade in from 0 at the beginning of its duration
+        fadeOut = //the time it takes for the wind to fade out to 0 at the end of its duration
+        offset = //how much to offset the beginning of the interval by
+    }
+
     TimeSpeedMultiplierCurve
     {
         //Adds a multiplier to the wind speed based on the time. 
         //All wind objects can use this curve
+        //NOTE: this will override the TimeSettings node.
     }
     LongitudeTimeCurve
     {
@@ -155,10 +165,20 @@ Wind
 ```
 Flowmap
 {
+    TimeSettings //controls fade-in and fade-out
+    {
+        interval = //the total duration of the time interval
+        duration = //the duration that the wind lasts within the time interval, starting at the beginning of the interval
+        fadeIn = //the time it takes for the wind begins to fade in from 0 at the beginning of its duration
+        fadeOut = //the time it takes for the wind to fade out to 0 at the end of its duration
+        offset = //how much to offset the beginning of the interval by
+    }
+
     TimeSpeedMultiplierCurve
     {
         //Adds a multiplier to the wind speed based on the time.
         //This multiplier is applied to all three components of the wind speed
+        //NOTE: this will override the TimeSettings node.
     }
 }
 ```
